@@ -1,0 +1,5 @@
+-Pedir para o claude animar a landing page
+-Analizar o design das paginas e ver oque pode melhorar
+-testar
+-colocar modo dark que é alterado por um botão que combine com o design
+-colocar uma frase mais marcante
